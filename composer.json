@@ -1,0 +1,20 @@
+{
+    "name": "bank/bank-account",
+    "description": "Bank account implementation with strict typing and exception handling",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bank\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alsu-creator",
+            "email": "aksu.muhut@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
